@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const budgets_1 = require("../controllers/budgets");
+const auth_1 = require("../middleware/auth");
+const router = (0, express_1.Router)();
+router.use(auth_1.requireAuth);
+router.get('/current', budgets_1.getCurrentBudget);
+router.post('/', budgets_1.upsertBudget);
+exports.default = router;

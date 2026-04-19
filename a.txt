@@ -1,0 +1,7 @@
+postgresql://neondb_owner:npg_bsOxedY3L0zA@ep-odd-scene-am0u7ube.c-5.us-east-1.aws.neon.tech/neondb?sslmode=require
+
+(Install & Initialize)
+npx neonctl@latest init
+npx neonctl@latest init
+brew install neonctl && neonctl init
+
